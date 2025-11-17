@@ -44,7 +44,6 @@ function updatePop(){
 
 
 /**
- * TODO: push a new value to the arr array.
  * @param item a new value
  */
 function arrPush(item){
@@ -53,7 +52,6 @@ function arrPush(item){
 
 
 /**
- * TODO: pop a value from the arr array.
  */
 function arrPop(){
     arr.pop();
@@ -61,7 +59,6 @@ function arrPop(){
 
 
 /**
- * TODO: return the length of arr
  */
 function arrLength(){
     return arr.length;
